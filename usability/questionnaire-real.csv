@@ -1,0 +1,6 @@
+﻿"participant_id","version","sus_q1","sus_q2","sus_q3","sus_q4","sus_q5","sus_q6","sus_q7","sus_q8","sus_q9","sus_q10","sus_score","trust_1_to_7","comment"
+"P01","v2","5","1","4","1","4","2","5","1","5","1","92.5","7","{""status"":""complete"",""finishedAt"":""2026-12-09T23:29:42.434Z"",""environment"":""同一Windows电脑"",""comments"":[""没有"",""无"",""无""]}"
+"P02","v2","5","1","5","1","5","1","5","1","5","1","100","5","{""status"":""complete"",""finishedAt"":""2026-12-09T23:33:10.509Z"",""environment"":""校园网"",""comments"":[""无"",""无"",""无""]}"
+"P03","v2","5","1","5","1","5","1","5","1","4","1","97.5","7","{""status"":""complete"",""finishedAt"":""2026-12-09T23:37:10.899Z"",""environment"":""校园网"",""comments"":[""无"",""无"",""无""]}"
+"P04","v2","5","1","5","1","5","1","5","1","5","1","100","7","{""status"":""complete"",""finishedAt"":""2026-12-09T23:49:20.300Z"",""environment"":""Windows/Edge/校园网"",""comments"":["""","""",""""]}"
+"P05","v2","5","1","5","1","5","2","5","1","4","1","95","7","{""status"":""complete"",""finishedAt"":""2026-12-09T23:51:40.942Z"",""environment"":""Windows/Edge/校园网"",""comments"":[""无"",""无"",""无""]}"

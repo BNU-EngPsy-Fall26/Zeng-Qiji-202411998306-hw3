@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学习房间 · 真人测试记录</title><link rel="stylesheet" href="recorder.css"><script defer src="recorder-core.js"></script><script defer src="recorder.js"></script></head>
+<body><main>
+<header><p class="eyebrow">工程心理学 · 可用性测试</p><h1>一起看看，学习房间好不好用</h1><p>主持人记录任务，参与者独立填写问卷。仅在当前浏览器保存；换浏览器前导出JSON备份。</p></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="setup"><h2>测试准备</h2><p>先阅读 <a href="protocol.md" target="_blank">固定方案</a> 与 <a href="questionnaire.md" target="_blank">问卷说明</a>。正式发放前由学生确认中文工作译文；此页不是已经验证的中文版量表。</p>
+<label class="check"><input id="protocol" type="checkbox">主持人已确认任务成功标准和问卷用词，所有参与者使用同一套材料。</label>
+<label class="check"><input id="consent" type="checkbox">这是一名作者之外的真实参与者，已知晓自愿、可退出；不记录姓名学号，不未经同意录音录像。</label>
+<p>学习房间会把提问和对话发给课程模型；请勿输入隐私。主测试使用文字，关闭自动朗读。</p>
+<div class="grid"><label>匿名编号<select id="participant"><option>P01</option><option>P02</option><option>P03</option><option>P04</option><option>P05</option></select></label><label>课程/使用经验（不填身份信息）<input id="experience" maxlength="240" placeholder="例如：正在学工程心理学，首次使用"></label><label>实际测试版本<input id="version" value="v2" maxlength="120"></label><label>设备、浏览器和网络条件<input id="environment" maxlength="300" placeholder="如：同一Windows电脑 / Chrome / 校园网"></label></div>
+<p class="small">若测试v2，应使用与v2冻结归档一致的学习房间。v2评估指纹：14a45d1d563eb49e68e4a906e579d77244ed0ab81902b476a00d0467872c50cf。该指纹用于核对，不会自动检查正在使用的页面。</p>
+<button id="begin">建立本次记录</button></section>
+<section id="session" hidden><div class="bar"><h2 id="sessionTitle"></h2><button id="backupDraft" class="secondary">导出JSON备份</button></div><p id="sessionMeta"></p><p>达到成功标准后停止计时，再选结果。失败、求助和故障均如实记录；刷新页面不会重置计时。每项最多240秒。</p><div id="tasks"></div>
+<button id="showQuestionnaire" class="secondary">进入参与者独立问卷</button>
+<div id="questionnaire" hidden><h2>请参与者独立作答</h2><p>根据刚才使用的系统作答。1=非常不同意，2=不同意，3=中立，4=同意，5=非常同意。可以留空或退出。主持人不代填、不暗示分数。</p><div id="questions"></div><label>当它解释课程概念时，我愿意在核对出处的前提下参考它的回答。<select id="trust"><option value="">未回答</option></select></label><p class="small">自拟信任题：1=完全不同意，7=完全同意。与SUS分别报告。</p><label>最难完成的操作或最不理解的回答<textarea id="comment0"></textarea></label><label>哪个回答让你想进一步核对？为什么<textarea id="comment1"></textarea></label><label>最希望改的一点<textarea id="comment2"></textarea></label></div>
+<label class="check"><input id="attest" type="checkbox">主持人确认：本记录来自该真实参与者；任务结果是实际观察，问卷由参与者独立回答（未回答的题目保留空白）。</label><div class="bar"><button id="finish">保存本人的正式记录</button><button id="withdraw" class="secondary">参与者退出：保存部分记录</button></div><p class="small">退出者不会被算作完成三任务的人。退出时未开始的任务标为“退出未开始”，已停止的任务保留原结果。</p></section>
+<section><h2>已保存的匿名记录</h2><p id="summary">尚无正式记录。</p><div id="records"></div><div class="bar"><button id="exportTasks" class="secondary">导出任务CSV</button><button id="exportQuestionnaire" class="secondary">导出问卷CSV</button><button id="exportJson" class="secondary">导出全部JSON备份</button></div><p>CSV只含已正式保存的记录；JSON同时含未完成草稿。缺答不补中立分，SUS缺一题就不计算完整分数；SUS不是答对百分比。</p><label>从JSON恢复（只在本页无记录和草稿时允许）<input id="restore" type="file" accept="application/json,.json"></label><p class="small">请只导入自己导出的原始备份，并保留原文件。浏览器清理数据会删除本地记录，建议每人结束后备份。</p></section>
+<footer>本页不发送网络请求、不收集个人身份。尚未招募真人时，记录应保持空白。测试应用请另开学习房间页面。</footer>
+</main></body></html>
