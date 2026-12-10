@@ -1,0 +1,1 @@
+window.CONFIG = { LAB: 'https://attention-lab-production.up.railway.app', PROJECT: 'ZUC5DJ', VERSION: 'dev', TEMPERATURE: 0.3, MAX_TOKENS: 1200, KEEP_TURNS: 6, VOICE_SERVICE: 'http://127.0.0.1:8766' };
