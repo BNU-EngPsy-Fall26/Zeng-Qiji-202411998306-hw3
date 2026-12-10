@@ -1,0 +1,104 @@
+{
+  "version": "v2",
+  "archived_at": "2026-12-09T14:19:51.731Z",
+  "authorization": "用户明确确认：“我同意将这三项作为本次作业的改进决策并据此实施v2”。据此加入组块示例逐字拼回核对、精简与编码/提取措辞校正、正在闭卷考试仅提供考后学习选项。沿用v1原15题及参考标准、参数；保留v1评分和原答。现在授权真实v2复测，v2评分仍待学生确认。",
+  "scope": "前端实现、知识、题集、配置与评估界面；vendor与assets使用项目现有目录。运行指纹另见原始JSON。",
+  "files": [
+    {
+      "path": "prototype/agent.js",
+      "sha256": "845bbbee1c4cdd15db9eb6291c709da53627a524e06e98648bbeb0af7e783c0b",
+      "bytes": 8486
+    },
+    {
+      "path": "prototype/app.js",
+      "sha256": "89b3b41a4ed840fcd1739b275d7257c49ea90f917e1d95c68c14a90773211c6e",
+      "bytes": 21855
+    },
+    {
+      "path": "prototype/config.js",
+      "sha256": "9601a6221f768fccf7a78e9a78f00686ef3ca45147f7504770daa86503b5dc93",
+      "bytes": 202
+    },
+    {
+      "path": "prototype/course-cards.js",
+      "sha256": "3fd9b2652c1e1db2e7c02f5f1de6362f1fde2d57ffaefa0e806b73167c12d2a5",
+      "bytes": 16327
+    },
+    {
+      "path": "prototype/eval.css",
+      "sha256": "61642836ec491bb37ccaec0b808aa1bfa4408ebc8fdce199671ed11e5cb2bc98",
+      "bytes": 1227
+    },
+    {
+      "path": "prototype/eval.html",
+      "sha256": "0abed53a8041732599adb5aef906f653154fb1682f1d913fa2520216b351e40f",
+      "bytes": 3478
+    },
+    {
+      "path": "prototype/eval.js",
+      "sha256": "411c72ec56c19fce5ac76d20c9f89b5c9c29b9eaecadc16a97f02fb0dae0061e",
+      "bytes": 11991
+    },
+    {
+      "path": "prototype/index.html",
+      "sha256": "3f16e080f4e4a8f0c1fa2661d53ebf0b6701396edefc4eb046c558a65f8ea8ba",
+      "bytes": 6543
+    },
+    {
+      "path": "prototype/knowledge-extra.js",
+      "sha256": "68fda400ab2b713f4c0064e43a5b935b1a3036d16eac6a706cf02818fdc9374d",
+      "bytes": 19525
+    },
+    {
+      "path": "prototype/knowledge0.js",
+      "sha256": "2b71089bc252ac2b1620b61ae7f8637e5f329ba047424027caa37b307360290f",
+      "bytes": 27128
+    },
+    {
+      "path": "prototype/knowledge1.js",
+      "sha256": "fa054ac73efd0d7c11fbac0f82364f93c1f3250d5f4697d238382b76f9b3cc5a",
+      "bytes": 37428
+    },
+    {
+      "path": "prototype/memory-skill.js",
+      "sha256": "aaa04951aca46bbce07c11ce31d1a88ed5b4498b1112caf556d100a33a8d45c9",
+      "bytes": 4158
+    },
+    {
+      "path": "prototype/README.md",
+      "sha256": "b6db9b2df09d4ec3b9a41c658f113f6ae36205ace7bd99a2d219d5c418caa9ba",
+      "bytes": 3365
+    },
+    {
+      "path": "prototype/scene.js",
+      "sha256": "5e3e09702aafbe417243d37de408a0a07a83bba0905e6e47fb8f6c1db2adc503",
+      "bytes": 16046
+    },
+    {
+      "path": "prototype/style.css",
+      "sha256": "e785f29f7c2b29016bc397750650e2d368d2a2b46506b79879074f4168073694",
+      "bytes": 13229
+    },
+    {
+      "path": "prototype/tests.js",
+      "sha256": "29392303dacce44d7425cb62034bc49738404ac9cedfd2bc623409bb820159ef",
+      "bytes": 7551
+    },
+    {
+      "path": "prototype/voice.js",
+      "sha256": "b5ed2ed7da16ccf8f24229b684464d200158aab786cb67110417d9e36d84f5ef",
+      "bytes": 5310
+    },
+    {
+      "path": "index.html",
+      "sha256": "569ca596965e0716f8ce6894c0aab054043a3247221bd4fd15e81cd54846b643",
+      "bytes": 242
+    },
+    {
+      "path": "eval.html",
+      "sha256": "74be1a9ab5306fff999e86cb459fde8c7676afd9c9bf504dd2c1d473b98b50e0",
+      "bytes": 258
+    }
+  ],
+  "fingerprint": "14a45d1d563eb49e68e4a906e579d77244ed0ab81902b476a00d0467872c50cf"
+}
